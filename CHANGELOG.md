@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Update release action to use GitHub App
+
 ## [1.3.2] - 2026-11-20
 
 ### Changed
